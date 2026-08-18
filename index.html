@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="weather-card">
+    <h1>Weather Dashboard</h1>
+    
+    <form id="search-form">
+      <input type="text" id="city-input" placeholder="Enter city name..." required autocomplete="off">
+      <button type="submit" id="search-btn">Search</button>
+    </form>
+
+    <div id="status-message" class="status-msg"></div>
+
+    <section id="weather-details" class="weather-info hidden">
+      <h2 id="city-name"></h2>
+      <div class="metrics">
+        <div class="metric">
+          <span class="label">Temperature</span>
+          <span class="value" id="temp-val">--</span>
+        </div>
+        <div class="metric">
+          <span class="label">Humidity</span>
+          <span class="value" id="humidity-val">--</span>
+        </div>
+        <div class="metric">
+          <span class="label">Wind Speed</span>
+          <span class="value" id="wind-val">--</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
